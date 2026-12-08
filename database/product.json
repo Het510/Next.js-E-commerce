@@ -1,0 +1,538 @@
+[
+  {
+    "name": "Sony WH-1000XM5 Wireless Noise-Canceling Headphones",
+    "slug": "sony-wh-1000xm5-headphones",
+    "description": "Industry-leading noise cancellation powered by two processors and eight microphones. Features 30-hour battery life, ultra-comfortable soft fit leather, and crystal-clear hands-free calling with multipoint Bluetooth connectivity.",
+    "price": 349.99,
+    "compareAtPrice": 399.99,
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "brand": "Sony",
+    "images": [
+      "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 28,
+    "variants": [
+      { "name": "Color", "value": "Midnight Black", "stock": 18 },
+      { "name": "Color", "value": "Platinum Silver", "stock": 10 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Keychron Q1 Pro QMK Mechanical Keyboard",
+    "slug": "keychron-q1-pro-mechanical-keyboard",
+    "description": "Full CNC machined aluminum wireless mechanical keyboard with QMK/VIA programmability, double-gasket mount design, hot-swappable PCB, and PBT double-shot keycaps for effortless Mac and Windows workflows.",
+    "price": 199.00,
+    "compareAtPrice": 229.00,
+    "category": "Electronics",
+    "subcategory": "Accessories",
+    "brand": "Keychron",
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 19,
+    "variants": [
+      { "name": "Switch", "value": "Tactile Banana", "stock": 11 },
+      { "name": "Switch", "value": "Linear Red", "stock": 8 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Apple Watch Ultra 2 Titanium Smartwatch",
+    "slug": "apple-watch-ultra-2-smartwatch",
+    "description": "Rugged 49mm aerospace-grade titanium case with precision dual-frequency GPS, up to 36 hours of battery life, 3000-nit Retina display, and advanced health, dive, and endurance training metrics.",
+    "price": 779.00,
+    "compareAtPrice": 799.00,
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "brand": "Apple",
+    "images": [
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 14,
+    "variants": [
+      { "name": "Band", "value": "Alpine Loop Orange", "stock": 7 },
+      { "name": "Band", "value": "Trail Loop Black", "stock": 7 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 0
+  },
+  {
+    "name": "Fujifilm X100VI Compact Digital Camera",
+    "slug": "fujifilm-x100vi-digital-camera",
+    "description": "40.2MP X-Trans CMOS 5 HR sensor paired with a razor-sharp 23mm f/2 fixed lens, 5-axis in-body image stabilization, classic dial ergonomics, and 20 iconic Film Simulation modes.",
+    "price": 1599.00,
+    "compareAtPrice": null,
+    "category": "Electronics",
+    "subcategory": "Cameras",
+    "brand": "Fujifilm",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 4,
+    "variants": [
+      { "name": "Finish", "value": "Classic Silver", "stock": 2 },
+      { "name": "Finish", "value": "Anodized Black", "stock": 2 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bose SoundLink Max Portable Speaker",
+    "slug": "bose-soundlink-max-speaker",
+    "description": "Deep, room-filling stereo sound in a rugged IP67 waterproof and dustproof chassis. Delivers 20 hours of continuous playtime and doubles as a USB-C power bank for mobile devices.",
+    "price": 329.00,
+    "compareAtPrice": 399.00,
+    "category": "Electronics",
+    "subcategory": "Audio",
+    "brand": "Bose",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 22,
+    "variants": [
+      { "name": "Color", "value": "Charcoal Black", "stock": 14 },
+      { "name": "Color", "value": "Blue Dusk", "stock": 8 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 0
+  },
+  {
+    "name": "Anker Prime 100W GaN Fast Charger",
+    "slug": "anker-prime-100w-gan-charger",
+    "description": "Ultra-compact 3-port GaN wall charger featuring dual USB-C and one USB-A port, intelligent ActiveShield 2.0 temperature monitoring, and foldable prongs for effortless travel.",
+    "price": 74.99,
+    "compareAtPrice": 89.99,
+    "category": "Electronics",
+    "subcategory": "Accessories",
+    "brand": "Anker",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 45,
+    "variants": [
+      { "name": "Color", "value": "Space Gray", "stock": 45 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 0
+  },
+  {
+    "name": "Aether Merino Wool Tailored Overcoat",
+    "slug": "aether-merino-wool-overcoat",
+    "description": "Crafted from Italian double-faced virgin wool with a breathable cupro lining, clean notched lapels, and hidden magnetic storm placket for crisp cold-weather silhouettes.",
+    "price": 485.00,
+    "compareAtPrice": 550.00,
+    "category": "Fashion",
+    "subcategory": "Outerwear",
+    "brand": "Aether",
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 16,
+    "variants": [
+      { "name": "Size", "value": "S / Camel", "stock": 4 },
+      { "name": "Size", "value": "M / Camel", "stock": 6 },
+      { "name": "Size", "value": "L / Charcoal", "stock": 6 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Common Projects Original Achilles Low Sneakers",
+    "slug": "common-projects-achilles-low",
+    "description": "Minimalist Italian-made low-top sneakers crafted from supple full-grain Nappa leather, complete with stitched Margom rubber cupsoles and signature gold-foil serial stamping.",
+    "price": 425.00,
+    "compareAtPrice": null,
+    "category": "Fashion",
+    "subcategory": "Footwear",
+    "brand": "Common Projects",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 12,
+    "variants": [
+      { "name": "Size", "value": "EU 41 / White", "stock": 4 },
+      { "name": "Size", "value": "EU 42 / White", "stock": 5 },
+      { "name": "Size", "value": "EU 43 / Black", "stock": 3 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bellroy Transit Workpack 26L",
+    "slug": "bellroy-transit-workpack-26l",
+    "description": "Designed to bridge daily commutes and weekend flights, with a separate padded 16-inch laptop vault, quick-access sunglasses pocket, and recycled water-resistant woven fabric.",
+    "price": 219.00,
+    "compareAtPrice": 249.00,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "brand": "Bellroy",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 25,
+    "variants": [
+      { "name": "Color", "value": "Raven Black", "stock": 15 },
+      { "name": "Color", "value": "Bronze", "stock": 10 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 0
+  },
+  {
+    "name": "Ray-Ban Clubmaster Classic Polarized Sunglasses",
+    "slug": "ray-ban-clubmaster-polarized",
+    "description": "Iconic 1950s-inspired browline acetate and gold-tone metal frame fitted with G-15 polarized crystal green lenses for superior glare reduction and 100% UV protection.",
+    "price": 198.00,
+    "compareAtPrice": 225.00,
+    "category": "Fashion",
+    "subcategory": "Eyewear",
+    "brand": "Ray-Ban",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 30,
+    "variants": [
+      { "name": "Frame", "value": "Tortoise / Gold", "stock": 18 },
+      { "name": "Frame", "value": "Matte Black / Gold", "stock": 12 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 0
+  },
+  {
+    "name": "Everlane Cashmere Crewneck Sweater",
+    "slug": "everlane-cashmere-crewneck",
+    "description": "Grade-A Mongolian cashmere knitted in a balanced 2-ply gauge for featherlight warmth, ribbed collar and cuffs, and a relaxed everyday drape.",
+    "price": 148.00,
+    "compareAtPrice": 175.00,
+    "category": "Fashion",
+    "subcategory": "Outerwear",
+    "brand": "Everlane",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 3,
+    "variants": [
+      { "name": "Size", "value": "M / Heather Oat", "stock": 2 },
+      { "name": "Size", "value": "L / Navy", "stock": 1 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.5,
+    "reviewCount": 0
+  },
+  {
+    "name": "Bellroy Apex Slim Sleeve Leather Wallet",
+    "slug": "bellroy-apex-slim-sleeve",
+    "description": "Precision-molded stitchless leather wallet featuring a satisfying magnetic closure, quick-draw card tabs, and full-grain sustainably sourced hides.",
+    "price": 129.00,
+    "compareAtPrice": null,
+    "category": "Fashion",
+    "subcategory": "Bags",
+    "brand": "Bellroy",
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 0,
+    "variants": [
+      { "name": "Color", "value": "Indigo", "stock": 0 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Fellow Stagg EKG Pro Electric Pour-Over Kettle",
+    "slug": "fellow-stagg-ekg-pro-kettle",
+    "description": "Precision variable-temperature gooseneck kettle with high-resolution color display, scheduled boil mode, brew stopwatch, and matte architectural finish for specialty coffee.",
+    "price": 195.00,
+    "compareAtPrice": 215.00,
+    "category": "Home & Living",
+    "subcategory": "Kitchen",
+    "brand": "Fellow",
+    "images": [
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 20,
+    "variants": [
+      { "name": "Finish", "value": "Matte Black / Walnut", "stock": 12 },
+      { "name": "Finish", "value": "Matte White / Maple", "stock": 8 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Muuto Leaf Architectural LED Table Lamp",
+    "slug": "muuto-leaf-led-table-lamp",
+    "description": "Sculptural Nordic table lamp crafted from spun aluminum and brass with a rotatable asymmetrical shade and stepless dimming for warm, glare-free desk or bedside illumination.",
+    "price": 265.00,
+    "compareAtPrice": 299.00,
+    "category": "Home & Living",
+    "subcategory": "Lighting",
+    "brand": "Muuto",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 11,
+    "variants": [
+      { "name": "Color", "value": "Warm Gray", "stock": 6 },
+      { "name": "Color", "value": "Dark Green", "stock": 5 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 0
+  },
+  {
+    "name": "HAY Rey Solid Beechwood Lounge Chair",
+    "slug": "hay-rey-solid-beech-chair",
+    "description": "Iconic Swiss-engineered stackable dining and accent chair featuring rounded solid beech edges, screwless aluminum-to-wood joints, and a water-based matte lacquer.",
+    "price": 395.00,
+    "compareAtPrice": null,
+    "category": "Home & Living",
+    "subcategory": "Furniture",
+    "brand": "Hay",
+    "images": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 8,
+    "variants": [
+      { "name": "Finish", "value": "Natural Beech", "stock": 5 },
+      { "name": "Finish", "value": "Smoked Oak", "stock": 3 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Aesop Resurrection Aromatique Hand & Body Set",
+    "slug": "aesop-resurrection-hand-body-set",
+    "description": "Botanical cleansing duo formulated with mandarin rind, rosemary leaf, and cedar atlas to gently purify and deeply nourish hardworking skin without synthetic fragrances.",
+    "price": 118.00,
+    "compareAtPrice": 135.00,
+    "category": "Home & Living",
+    "subcategory": "Decor",
+    "brand": "Aesop",
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 32,
+    "variants": [
+      { "name": "Size", "value": "2 x 500ml Amber Glass", "stock": 32 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Vitra Ceramic Tabletop Sculptural Vase",
+    "slug": "vitra-ceramic-sculptural-vase",
+    "description": "Hand-glazed matte stoneware vessel designed for minimalist dried botanicals or fresh seasonal stems, adding tactile warmth to shelves and dining tables.",
+    "price": 88.00,
+    "compareAtPrice": 105.00,
+    "category": "Home & Living",
+    "subcategory": "Decor",
+    "brand": "Vitra",
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 17,
+    "variants": [
+      { "name": "Color", "value": "Chalk Ivory", "stock": 10 },
+      { "name": "Color", "value": "Terracotta Clay", "stock": 7 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 0
+  },
+  {
+    "name": "Fellow Ode Brew Grinder Gen 2",
+    "slug": "fellow-ode-brew-grinder-gen2",
+    "description": "Cafe-grade 64mm flat-burr home coffee grinder with 31 stepped grind settings, anti-static ionizer technology, and magnetic catch cup for clean countertop brewing.",
+    "price": 345.00,
+    "compareAtPrice": null,
+    "category": "Home & Living",
+    "subcategory": "Kitchen",
+    "brand": "Fellow",
+    "images": [
+      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 9,
+    "variants": [
+      { "name": "Color", "value": "Matte Black", "stock": 9 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Therabody Theragun PRO Plus Percussive Massager",
+    "slug": "theragun-pro-plus-massager",
+    "description": "Deep-tissue percussive therapy paired with built-in near-infrared LED light, vibration, and cold/heat attachment compatibility for accelerated athletic muscle recovery.",
+    "price": 549.00,
+    "compareAtPrice": 599.00,
+    "category": "Sports & Outdoors",
+    "subcategory": "Fitness",
+    "brand": "Therabody",
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 13,
+    "variants": [
+      { "name": "Edition", "value": "Standard Kit", "stock": 13 }
+    ],
+    "featured": true,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Yeti Rambler 36oz Vacuum Insulated Bottle",
+    "slug": "yeti-rambler-36oz-bottle",
+    "description": "18/8 kitchen-grade stainless steel bottle with double-wall vacuum insulation and leakproof Chug Cap. Keeps ice water cold for over 24 hours on trails or commutes.",
+    "price": 50.00,
+    "compareAtPrice": null,
+    "category": "Sports & Outdoors",
+    "subcategory": "Hydration",
+    "brand": "Yeti",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 54,
+    "variants": [
+      { "name": "Color", "value": "Navy", "stock": 24 },
+      { "name": "Color", "value": "Alpine Olive", "stock": 30 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 0
+  },
+  {
+    "name": "Peak Design Travel Duffelpack 65L",
+    "slug": "peak-design-duffelpack-65l",
+    "description": "Expandable weatherproof 100% recycled nylon travel pack with stowable ergonomic shoulder straps, padded hip belt, and wide-mouth theft-deterrent main zip.",
+    "price": 249.95,
+    "compareAtPrice": 279.95,
+    "category": "Sports & Outdoors",
+    "subcategory": "Travel",
+    "brand": "Peak Design",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 15,
+    "variants": [
+      { "name": "Color", "value": "Sage", "stock": 8 },
+      { "name": "Color", "value": "Black", "stock": 7 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 0
+  },
+  {
+    "name": "Patagonia Nano Puff Packable Insulated Jacket",
+    "slug": "patagonia-nano-puff-jacket",
+    "description": "Windproof, water-resistant recycled ripstop shell insulated with 60-g PrimaLoft Gold Eco that packs cleanly into its own zippered chest pocket for alpine layering.",
+    "price": 239.00,
+    "compareAtPrice": null,
+    "category": "Sports & Outdoors",
+    "subcategory": "Travel",
+    "brand": "Patagonia",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 21,
+    "variants": [
+      { "name": "Size", "value": "M / Forge Grey", "stock": 11 },
+      { "name": "Size", "value": "L / Obsidian", "stock": 10 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 0
+  },
+  {
+    "name": "Hydro Flask Trail Series Lightweight 32oz",
+    "slug": "hydro-flask-trail-32oz",
+    "description": "25% lighter than standard stainless steel bottles thanks to thinned pro-grade walls and a perforated flexible strap built for long-distance backcountry hikes.",
+    "price": 49.95,
+    "compareAtPrice": 56.00,
+    "category": "Sports & Outdoors",
+    "subcategory": "Hydration",
+    "brand": "Hydro Flask",
+    "images": [
+      "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 38,
+    "variants": [
+      { "name": "Color", "value": "Slate", "stock": 20 },
+      { "name": "Color", "value": "Topaz", "stock": 18 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 0
+  },
+  {
+    "name": "Therabody Wave Solo Vibrating Recovery Ball",
+    "slug": "therabody-wave-solo-ball",
+    "description": "Ultra-portable smart vibration therapy ball engineered to pinpoint tension in feet, shoulders, and hips with QuietRoll silicone dampening and 3 intensity levels.",
+    "price": 79.00,
+    "compareAtPrice": null,
+    "category": "Sports & Outdoors",
+    "subcategory": "Fitness",
+    "brand": "Therabody",
+    "images": [
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "stock": 27,
+    "variants": [
+      { "name": "Color", "value": "Matte Black", "stock": 27 }
+    ],
+    "featured": false,
+    "isActive": true,
+    "rating": 4.5,
+    "reviewCount": 0
+  }
+]
